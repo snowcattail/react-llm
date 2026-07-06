@@ -1,0 +1,1 @@
+export const DEEPSEEK_API_KEY = "sk-your-deepseek-api-key";
